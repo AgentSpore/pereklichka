@@ -12,6 +12,7 @@ def guide() -> str:
     return f"""<!doctype html>
 <html lang="ru"><head>
 <meta charset="utf-8">
+<meta name="yandex-verification" content="43990bc000d5a737">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Семейная перекличка через Алису и Telegram — как настроить</title>
 <meta name="description" content="Настройте ежедневную голосовую отметку близкого

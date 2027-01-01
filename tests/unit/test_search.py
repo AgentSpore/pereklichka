@@ -16,6 +16,9 @@ def test_public_guide_only() -> None:
     assert page.status_code == 200
     assert "synthetic" not in page.text
     assert f'rel="canonical" href="{root}"' in page.text
+    head = page.text.partition("</head>")[0]
+    assert head.count('name="yandex-verification"') == 1
+    assert 'name="yandex-verification" content=""' not in head
     assert "<h1>" in page.text and "https://t.me/PereklichkaAppBot" in page.text
     assert root + "sitemap.xml" in client.get("/robots.txt").text
     xml = client.get("/sitemap.xml").text
